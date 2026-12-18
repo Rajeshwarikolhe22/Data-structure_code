@@ -1,4 +1,4 @@
-include<iostream>
+#include<iostream>
 #define max_size 10
 using namespace std;
 void push(int n);
